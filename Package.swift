@@ -6,7 +6,7 @@ import PackageDescription
 let package = Package(
     name: "RSD",
     platforms: [
-        .iOS("17.4"), .macOS(.v14),
+        .iOS("16.4"), .macOS(.v14),
     ],
     products: [
         .library(
