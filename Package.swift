@@ -16,7 +16,7 @@ let approachableConcurrency: [SwiftSetting] = [
 let package = Package(
     name: "RSD",
     platforms: [
-        .iOS("17.4"),
+        .iOS("16.4"),
         .macOS(.v14),
     ],
     products: [
@@ -31,6 +31,7 @@ let package = Package(
         .package(url: "https://github.com/SwiftyJSON/SwiftyJSON", from: "4.0.0"),
         .package(url: "https://github.com/PlayLoader/SRPkit", from: "0.1.0"),
     ],
+    swiftLanguageModes: [.v5],
     targets: [
         .target(
             name: "RSD",
